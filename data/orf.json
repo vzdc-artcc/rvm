@@ -98,27 +98,9 @@
       "briteGroup": "B"
     },
     {
-      "number": 308,
-      "shortName": "R14",
-      "longName": "IAP ORF R14",
-      "briteGroup": "B"
-    },
-    {
       "number": 309,
       "shortName": "R23Z",
       "longName": "IAP ORF R23Z",
-      "briteGroup": "B"
-    },
-    {
-      "number": 310,
-      "shortName": "R32",
-      "longName": "IAP ORF R32",
-      "briteGroup": "B"
-    },
-    {
-      "number": 311,
-      "shortName": "S14",
-      "longName": "IAP ORF S14",
       "briteGroup": "B"
     },
     {
