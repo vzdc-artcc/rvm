@@ -27,20 +27,20 @@
     },
     {
       "number": 101,
-      "longName": "SID ORF HOLND",
       "shortName": "HOLND",
+      "longName": "SID ORF HOLND",
       "briteGroup": "B"
     },
     {
       "number": 102,
-      "longName": "SID ORF NUTIY",
       "shortName": "NUTIY",
+      "longName": "SID ORF NUTIY",
       "briteGroup": "B"
     },
     {
       "number": 103,
-      "longName": "SID ORF SWOPE",
       "shortName": "SWOPE",
+      "longName": "SID ORF SWOPE",
       "briteGroup": "B"
     },
     {
@@ -105,169 +105,169 @@
     },
     {
       "number": 501,
-      "shortName": "R20",
+      "shortName": "AKQ R20",
       "longName": "IAP AKQ R20",
       "briteGroup": "B"
     },
     {
       "number": 511,
-      "shortName": "I05",
+      "shortName": "CPK I05",
       "longName": "IAP CPK I05",
       "briteGroup": "B"
     },
     {
       "number": 512,
-      "shortName": "L05",
+      "shortName": "CPK L05",
       "longName": "IAP CPK L05",
       "briteGroup": "B"
     },
     {
       "number": 513,
-      "shortName": "R05",
+      "shortName": "CPK R05",
       "longName": "IAP CPK R05",
       "briteGroup": "B"
     },
     {
       "number": 514,
-      "shortName": "R23",
+      "shortName": "CPK R23",
       "longName": "IAP CPK R23",
       "briteGroup": "B"
     },
     {
       "number": 531,
-      "shortName": "R09",
+      "shortName": "FKN R09",
       "longName": "IAP FKN R09",
       "briteGroup": "B"
     },
     {
       "number": 532,
-      "shortName": "R27",
+      "shortName": "FKN R27",
       "longName": "IAP FKN R27",
       "briteGroup": "B"
     },
     {
       "number": 561,
-      "shortName": "R05",
+      "shortName": "ONX R05",
       "longName": "IAP ONX R05",
       "briteGroup": "B"
     },
     {
       "number": 562,
-      "shortName": "R23",
+      "shortName": "ONX R23",
       "longName": "IAP ONX R23",
       "briteGroup": "B"
     },
     {
       "number": 563,
-      "shortName": "VDMA",
+      "shortName": "ONX VDA",
       "longName": "IAP ONX VDMA",
       "briteGroup": "B"
     },
     {
       "number": 571,
-      "shortName": "I07",
+      "shortName": "PHF I07",
       "longName": "IAP PHF I07",
       "briteGroup": "B"
     },
     {
       "number": 572,
-      "shortName": "I25",
+      "shortName": "PHF I25",
       "longName": "IAP PHF I25",
       "briteGroup": "B"
     },
     {
       "number": 573,
-      "shortName": "L07",
+      "shortName": "PHF L07",
       "longName": "IAP PHF L07",
       "briteGroup": "B"
     },
     {
       "number": 574,
-      "shortName": "L20",
+      "shortName": "PHF L20",
       "longName": "IAP PHF L20",
       "briteGroup": "B"
     },
     {
       "number": 575,
-      "shortName": "L25",
+      "shortName": "PHF L25",
       "longName": "IAP PHF L25",
       "briteGroup": "B"
     },
     {
       "number": 576,
-      "shortName": "R02",
+      "shortName": "PHF R02",
       "longName": "IAP PHF R02",
       "briteGroup": "B"
     },
     {
       "number": 577,
-      "shortName": "R07",
+      "shortName": "PHF R07",
       "longName": "IAP PHF R07",
       "briteGroup": "B"
     },
     {
       "number": 578,
-      "shortName": "R20",
+      "shortName": "PHF R20",
       "longName": "IAP PHF R20",
       "briteGroup": "B"
     },
     {
       "number": 579,
-      "shortName": "R25",
+      "shortName": "PHF R25",
       "longName": "IAP PHF R25",
       "briteGroup": "B"
     },
     {
       "number": 581,
-      "shortName": "I10",
+      "shortName": "PVG I10",
       "longName": "IAP PVG I10",
       "briteGroup": "B"
     },
     {
       "number": 582,
-      "shortName": "L10",
+      "shortName": "PVG L10",
       "longName": "IAP PVG L10",
       "briteGroup": "B"
     },
     {
       "number": 583,
-      "shortName": "R10",
+      "shortName": "PVG R10",
       "longName": "IAP PVG R10",
       "briteGroup": "B"
     },
     {
       "number": 584,
-      "shortName": "R28",
+      "shortName": "PVG R28",
       "longName": "IAP PVG R28",
       "briteGroup": "B"
     },
     {
       "number": 591,
-      "shortName": "L04",
+      "shortName": "SFQ L04",
       "longName": "IAP SFQ L04",
       "briteGroup": "B"
     },
     {
       "number": 592,
-      "shortName": "R04",
+      "shortName": "SFQ R04",
       "longName": "IAP SFQ R04",
       "briteGroup": "B"
     },
     {
       "number": 593,
-      "shortName": "R07",
+      "shortName": "SFQ R07",
       "longName": "IAP SFQ R07",
       "briteGroup": "B"
     },
     {
       "number": 594,
-      "shortName": "R22",
+      "shortName": "SFQ R22",
       "longName": "IAP SFQ R22",
       "briteGroup": "B"
     },
     {
       "number": 595,
-      "shortName": "R25",
+      "shortName": "SFQ R25",
       "longName": "IAP SFQ R25",
       "briteGroup": "B"
     }
